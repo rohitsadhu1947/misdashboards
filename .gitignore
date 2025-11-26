@@ -1,0 +1,13 @@
+*.pyc
+__pycache__/
+*.csv
+*.xlsx
+*.xls
+.env
+.DS_Store
+*.log
+streamlit_app.py
+streamlit_requirements.txt
+home_page.py
+home_callbacks.py
+simple_home.py
